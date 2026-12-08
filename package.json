@@ -1,0 +1,12 @@
+{
+  "name": "servidor-mundo-multijugador",
+  "version": "1.0.0",
+  "description": "Servidor de salas en tiempo real para un juego 2D de GameMaker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
